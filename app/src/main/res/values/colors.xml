@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#0B0E14</color>
+    <color name="white">#FFFFFF</color>
+    <color name="tagline_teal">#94A3B8</color> <!-- Grayish teal for tagline -->
+    <color name="accent_teal">#00F2FE</color> <!-- Neon teal/cyan -->
+    <color name="dot_teal">#00F2FE</color>
+
+    <color name="black">#FF000000</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="login_bg">#061210</color>
+    <color name="subtitle_muted">#8AA8A1</color>
+    <color name="google_btn_text">#1F1F1F</color>
+    <color name="terms_text">#5C7A73</color>
+    <color name="footer_text">#324A44</color>
+</resources>

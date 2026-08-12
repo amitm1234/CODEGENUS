@@ -1,0 +1,67 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="600dp"
+    android:height="600dp"
+    android:viewportWidth="600"
+    android:viewportHeight="600">
+  <path
+      android:pathData="M250,120C180,120 180,200 150,230C130,250 110,260 90,270C110,280 130,290 150,310C180,340 180,420 250,420L280,420C230,400 200,350 200,310C200,290 180,280 160,270C180,260 200,250 200,230C200,190 230,140 280,120Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="90"
+          android:startY="120"
+          android:endX="280"
+          android:endY="420"
+          android:type="linear">
+        <item android:offset="0" android:color="#FF00F2FE"/>
+        <item android:offset="0.5" android:color="#FF4FACFE"/>
+        <item android:offset="1" android:color="#FF7F00FF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M380,120A150,150 0,1 0,480 400L480,270L360,270L360,310L430,310L430,360A110,110 0,1 1,360 160A110,110 0,0 1,440 210L480,180A150,150 0,0 0,380 120Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="257.08"
+          android:startY="120"
+          android:endX="480"
+          android:endY="416.73"
+          android:type="linear">
+        <item android:offset="0" android:color="#FF00F2FE"/>
+        <item android:offset="0.5" android:color="#FF4FACFE"/>
+        <item android:offset="1" android:color="#FF7F00FF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M320,230L360,270L320,310L340,310L380,270L340,230Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="320"
+          android:startY="230"
+          android:endX="380"
+          android:endY="310"
+          android:type="linear">
+        <item android:offset="0" android:color="#FF00F2FE"/>
+        <item android:offset="0.5" android:color="#FF4FACFE"/>
+        <item android:offset="1" android:color="#FF7F00FF"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+</vector>
